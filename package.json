@@ -1,0 +1,15 @@
+{
+  "name": "activity-04-css-selectors",
+  "version": "1.0.0",
+  "description": "W1 Activity 04: CSS Selectors - Style butterfly life cycle with element selectors",
+  "main": "index.html",
+  "scripts": {
+    "start": "servor --reload"
+  },
+  "keywords": ["css", "selectors", "styling", "images", "web-development"],
+  "author": "Telebort Engineering",
+  "license": "MIT",
+  "dependencies": {
+    "servor": "^4.0.2"
+  }
+}
